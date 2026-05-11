@@ -1,0 +1,1251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Undangan Pernikahan</title>
+
+<!-- GOOGLE FONT -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+:root{
+  --cream:#f8f4ef;
+  --gold:#c8a97e;
+  --soft-gold:#e7d5b7;
+  --dusty:#d9b7b0;
+  --text:#4a4a4a;
+  --shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+html,body{
+  width:100%;
+  overflow-x:hidden;
+}
+
+body{
+
+  font-family:'Poppins',sans-serif;
+
+  background:#ece7e1;
+
+  display:flex;
+  justify-content:center;
+
+  color:var(--text);
+}
+
+/* ========================= */
+/* WRAPPER */
+/* ========================= */
+
+.website-wrapper{
+
+  width:100%;
+  max-width:430px;
+
+  background:var(--cream);
+
+  min-height:100vh;
+
+  overflow:hidden;
+
+  position:relative;
+
+  box-shadow:
+  0 0 40px rgba(0,0,0,0.12);
+}
+
+/* ========================= */
+/* TYPO */
+/* ========================= */
+
+h1,h2,h3,h4{
+  font-family:'Cormorant Garamond',serif;
+}
+
+section{
+  padding:80px 22px;
+  position:relative;
+}
+
+.section-title{
+  text-align:center;
+  margin-bottom:45px;
+}
+
+.section-title h2{
+  font-size:2.8rem;
+  color:var(--gold);
+}
+
+.section-title p{
+  margin-top:10px;
+  color:#777;
+}
+
+/* ========================= */
+/* COVER */
+/* ========================= */
+
+.cover{
+
+  min-height:100vh;
+
+  background:
+  linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.35)),
+  url("./background2.jpeg.jpeg") center/cover;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  text-align:center;
+
+  color:white;
+
+  overflow:hidden;
+
+  position:relative;
+}
+
+.cover::before{
+
+  content:'';
+
+  position:absolute;
+
+  width:420px;
+  height:420px;
+
+  background:rgba(255,255,255,0.08);
+
+  border-radius:50%;
+
+  filter:blur(10px);
+
+  animation:float 8s ease-in-out infinite;
+}
+
+@keyframes float{
+
+  0%,100%{
+    transform:translateY(0);
+  }
+
+  50%{
+    transform:translateY(-20px);
+  }
+
+}
+
+.cover-content{
+  position:relative;
+  z-index:2;
+}
+
+.couple-photo{
+
+  width:180px;
+  height:180px;
+
+  border-radius:50%;
+
+  object-fit:cover;
+
+  border:5px solid rgba(255,255,255,0.7);
+
+  margin-bottom:25px;
+
+  box-shadow:var(--shadow);
+}
+
+.cover h3{
+
+  font-size:1.2rem;
+
+  letter-spacing:3px;
+
+  margin-bottom:15px;
+}
+
+.cover h1{
+
+  font-size:3.7rem;
+
+  line-height:1.1;
+
+  margin-bottom:18px;
+}
+
+.cover p{
+
+  letter-spacing:3px;
+
+  margin-bottom:30px;
+}
+
+/* ========================= */
+/* BUTTON */
+/* ========================= */
+
+.btn{
+
+  display:inline-block;
+
+  padding:14px 32px;
+
+  border-radius:50px;
+
+  background:var(--gold);
+
+  color:white;
+
+  text-decoration:none;
+
+  border:none;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+.btn:hover{
+
+  transform:translateY(-3px);
+
+  background:#b8905e;
+}
+
+/* ========================= */
+/* FLOWER */
+/* ========================= */
+
+.flower{
+
+  position:absolute;
+
+  opacity:0.12;
+
+  font-size:80px;
+}
+
+.flower.top{
+  top:10px;
+  left:10px;
+}
+
+/* ========================= */
+/* MEMPELAI */
+/* ========================= */
+
+.mempelai-container{
+
+  display:flex;
+  flex-direction:column;
+
+  gap:35px;
+}
+
+.card{
+
+  background:white;
+
+  border-radius:25px;
+
+  padding:35px 25px;
+
+  text-align:center;
+
+  box-shadow:var(--shadow);
+}
+
+.card img{
+
+  width:200px;
+  height:200px;
+
+  border-radius:50%;
+
+  object-fit:cover;
+
+  margin-bottom:20px;
+
+  border:6px solid var(--soft-gold);
+}
+
+.card h3{
+
+  font-size:2.1rem;
+
+  color:var(--gold);
+
+  margin-bottom:10px;
+}
+
+/* ========================= */
+/* GALLERY */
+/* ========================= */
+
+.gallery{
+
+  display:flex;
+  flex-direction:column;
+
+  gap:18px;
+}
+
+.gallery img{
+
+  width:100%;
+
+  height:430px;
+
+  object-fit:cover;
+
+  border-radius:25px;
+
+  box-shadow:var(--shadow);
+}
+
+/* ========================= */
+/* EVENT */
+/* ========================= */
+
+.event-wrapper{
+
+  display:flex;
+  flex-direction:column;
+
+  gap:25px;
+}
+
+.event-card{
+
+  background:white;
+
+  border-radius:25px;
+
+  padding:35px 25px;
+
+  box-shadow:var(--shadow);
+
+  position:relative;
+}
+
+.event-card::before{
+
+  content:'';
+
+  position:absolute;
+
+  top:0;
+  left:0;
+
+  width:100%;
+  height:8px;
+
+  background:
+  linear-gradient(
+    to right,
+    var(--gold),
+    var(--dusty)
+  );
+}
+
+.event-icon{
+
+  font-size:50px;
+
+  margin-bottom:20px;
+}
+
+.event-card h3{
+
+  color:var(--gold);
+
+  font-size:2rem;
+
+  margin-bottom:15px;
+}
+
+.event-card p{
+
+  margin:8px 0;
+
+  line-height:1.8;
+}
+
+/* ========================= */
+/* COUNTDOWN */
+/* ========================= */
+
+.countdown{
+
+  background:
+  linear-gradient(
+    135deg,
+    var(--dusty),
+    var(--soft-gold)
+  );
+
+  color:white;
+
+  border-radius:30px;
+
+  padding:45px 20px;
+
+  text-align:center;
+
+  box-shadow:var(--shadow);
+}
+
+.countdown-container{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(2,1fr);
+
+  gap:15px;
+
+  margin-top:30px;
+}
+
+.time-box{
+
+  background:rgba(255,255,255,0.15);
+
+  padding:20px;
+
+  border-radius:20px;
+}
+
+.time-box h2{
+  font-size:2.5rem;
+}
+
+/* ========================= */
+/* CALENDAR */
+/* ========================= */
+
+.calendar-box{
+
+  background:white;
+
+  padding:30px 20px;
+
+  border-radius:25px;
+
+  box-shadow:var(--shadow);
+}
+
+.calendar-header{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.calendar-grid{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(7,1fr);
+
+  gap:8px;
+
+  text-align:center;
+}
+
+.calendar-grid div{
+
+  padding:10px;
+
+  border-radius:10px;
+
+  font-size:14px;
+}
+
+.marked{
+
+  background:var(--gold);
+
+  color:white;
+
+  font-weight:bold;
+}
+
+/* ========================= */
+/* RSVP */
+/* ========================= */
+
+.rsvp-box{
+
+  background:white;
+
+  padding:35px 20px;
+
+  border-radius:25px;
+
+  box-shadow:var(--shadow);
+}
+
+.rsvp-box input,
+.rsvp-box textarea{
+
+  width:100%;
+
+  padding:15px;
+
+  margin-bottom:20px;
+
+  border-radius:15px;
+
+  border:1px solid #ddd;
+
+  outline:none;
+
+  font-family:'Poppins',sans-serif;
+}
+
+.messages{
+  margin-top:35px;
+}
+
+.message{
+
+  background:var(--cream);
+
+  padding:18px;
+
+  border-radius:18px;
+
+  margin-bottom:15px;
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer{
+
+  padding:80px 20px;
+
+  text-align:center;
+
+  background:white;
+}
+
+footer h2{
+
+  font-size:2.8rem;
+
+  color:var(--gold);
+
+  margin-top:15px;
+}
+
+/* ========================= */
+/* ANIMATION */
+/* ========================= */
+
+.fade-in{
+
+  opacity:0;
+
+  transform:translateY(40px);
+
+  transition:1s;
+}
+
+.fade-in.show{
+
+  opacity:1;
+
+  transform:translateY(0);
+}
+
+/* ========================= */
+/* DESKTOP */
+/* ========================= */
+
+@media(min-width:768px){
+
+  body{
+    padding:20px;
+  }
+
+  .website-wrapper{
+    border-radius:30px;
+  }
+
+}
+/* ========================= */
+/* FLOWER FALL ANIMATION */
+/* ========================= */
+
+.petal{
+  position:fixed;
+  top:-10px;
+  font-size:18px;
+  opacity:0.8;
+  z-index:9999;
+  pointer-events:none;
+  animation:fall linear forwards;
+}
+
+@keyframes fall{
+  to{
+    transform:translateY(110vh) rotate(360deg);
+    opacity:0;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="website-wrapper">
+<div id="flower-container"></div>
+
+<!-- ========================= -->
+<!-- MUSIC -->
+<!-- ========================= -->
+
+<audio id="bg-music" loop>
+
+<source 
+src="music.mp3.mpeg" 
+type="audio/mpeg">
+
+</audio>
+
+<audio id="click-sound">
+
+<source 
+src="music.mp3.mpeg" 
+type="audio/mpeg">
+
+</audio>
+
+<!-- ========================= -->
+<!-- COVER -->
+<!-- ========================= -->
+
+<section class="cover">
+
+<div class="cover-content">
+
+<img
+src="fotobersama.jpeg.jpeg"
+class="couple-photo">
+
+<h3>
+The Wedding Of
+</h3>
+
+<h1>
+Dede 
+<br>
+&
+<br>
+Deri 
+</h1>
+
+<p>
+Jum'at , 05 Juni 2026
+</p>
+
+<a
+href="#mempelai"
+class="btn"
+onclick="startAudio()">
+
+Buka Undangan
+
+</a>
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- FIRMAN ALLAH -->
+<!-- ========================= -->
+
+<section class="fade-in">
+
+<div class="section-title">
+
+<h2>Firman Allah SWT</h2>
+
+<p>
+Sebagai pengingat indah dalam ikatan suci pernikahan
+</p>
+
+</div>
+
+<div class="event-card" style="text-align:center;">
+
+<p style="
+font-size:18px;
+line-height:2.2;
+font-style:italic;
+color:#666;
+">
+
+“Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri agar kamu mendapatkan ketenangan hati dan merasa tenteram bersamanya. Dan Dia menjadikan di antara kamu rasa cinta dan kasih sayang. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda bagi kaum yang berpikir.”
+
+</p>
+
+<br>
+
+<h3 style="
+font-size:1.8rem;
+margin-top:10px;
+">
+QS. Ar-Rum : 21
+</h3>
+
+<br>
+
+<p style="
+font-size:16px;
+line-height:2;
+color:#777;
+">
+
+“Semoga pernikahan ini menjadi awal dari perjalanan cinta yang penuh keberkahan, dipenuhi ketenangan, kasih sayang, serta selalu berada dalam lindungan Allah SWT.”
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- MEMPELAI -->
+<!-- ========================= -->
+
+<section
+id="mempelai"
+class="fade-in">
+
+<div class="flower top">❀</div>
+
+<div class="section-title">
+
+<h2>Mempelai</h2>
+
+<p>
+Dengan penuh rasa syukur
+</p>
+
+</div>
+
+<div class="mempelai-container">
+
+<div class="card">
+
+<img src="wanita.jpeg.jpeg">
+
+<h3>
+Dede Rahma Siti Fadillah
+</h3>
+
+<p>
+Putri Pertama dari
+</p>
+
+<p>
+Bapak Ahmad Muayad (Alm)
+&
+Ibu Ika Kartika
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="pria.jpeg.jpeg">
+
+<h3>
+Deri Ikhwanudin
+</h3>
+
+<p>
+Putra Ketiga dari
+</p>
+
+<p>
+Bapak Yadi Mulyadi
+&
+Ibu Kurniawati
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- GALERI -->
+<!-- ========================= -->
+
+<section class="fade-in">
+
+<div class="section-title">
+
+<h2>Our Story</h2>
+
+<p>
+
+</p>
+
+</div>
+
+<div class="gallery">
+
+<img src="belum.jpeg.jpeg">
+
+<img src="belum2.jpeg.jpeg">
+
+<img src="fotobersama.jpeg.jpeg">
+
+<img src="bckground.jpeg.jpeg">
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- EVENT -->
+<!-- ========================= -->
+
+<section class="fade-in">
+
+<div class="section-title">
+
+<h2>Wedding Event</h2>
+
+<p>
+Save The Date
+</p>
+
+</div>
+
+<div class="event-wrapper">
+
+
+
+<div class="event-card">
+
+<div class="event-icon">
+💍
+</div>
+
+<h3>Akad</h3>
+
+<p><strong>Tanggal:</strong> 05 Juni 2026</p>
+
+<p><strong>Jam:</strong> 07.00 WIB</p>
+
+<p><strong>Lokasi:</strong> Kediaman Mempelai Wanita</p>
+
+<p><strong>Alamat:</strong> Blok Cipagalo, Desa Buninagara, Kec. Malausma, Kab. Majalengka</p>
+
+<br>
+
+<a
+href="https://maps.app.goo.gl/zdJbC4SxsDZD2CQKA?g_st=ic"
+target="_blank"
+class="btn">
+
+Google Maps
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- COUNTDOWN -->
+<!-- ========================= -->
+
+<section class="fade-in">
+
+<div class="countdown">
+
+<h2 style="font-size:2.5rem;">
+Hitung Mundur Acara
+</h2>
+
+<div class="countdown-container">
+
+<div class="time-box">
+<h2 id="days">00</h2>
+<p>Hari</p>
+</div>
+
+<div class="time-box">
+<h2 id="hours">00</h2>
+<p>Jam</p>
+</div>
+
+<div class="time-box">
+<h2 id="minutes">00</h2>
+<p>Menit</p>
+</div>
+
+<div class="time-box">
+<h2 id="seconds">00</h2>
+<p>Detik</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- CALENDAR -->
+<!-- ========================= -->
+
+<section class="fade-in">
+
+<div class="section-title">
+
+<h2>Kalender Acara</h2>
+
+<p>
+Tandai tanggal spesial kami
+</p>
+
+</div>
+
+<div class="calendar-box">
+
+<div class="calendar-header">
+<h3>Juni 2026</h3>
+</div>
+
+<div class="calendar-grid">
+
+<div>Min</div>
+<div>Sen</div>
+<div>Sel</div>
+<div>Rab</div>
+<div>Kam</div>
+<div>Jum</div>
+<div>Sab</div>
+
+<div></div>
+<div>1</div>
+<div>2</div>
+<div>3</div>
+<div>4</div>
+
+<div class="marked">5</div>
+<div>6</div>
+<div>7</div>
+<div>8</div>
+<div>9</div>
+<div>10</div>
+<div>11</div>
+<div>12</div>
+<div>13</div>
+<div>14</div>
+<div>15</div>
+<div>16</div>
+<div>17</div>
+<div>18</div>
+<div>19</div>
+<div>20</div>
+<div>21</div>
+<div>22</div>
+<div>23</div>
+<div>24</div>
+<div>25</div>
+<div>26</div>
+<div>27</div>
+<div>28</div>
+<div>29</div>
+<div>30</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- RSVP -->
+<!-- ========================= -->
+
+<section class="fade-in">
+
+<div class="section-title">
+
+<h2>RSVP & Ucapan</h2>
+
+<p>
+Berikan doa terbaik Anda
+</p>
+
+</div>
+
+<div class="rsvp-box">
+
+<input
+type="text"
+id="name"
+placeholder="Nama Anda">
+
+<textarea
+id="message"
+rows="5"
+placeholder="Tulis ucapan dan doa..."></textarea>
+
+<button
+class="btn"
+onclick="addMessage()">
+
+Kirim Ucapan
+
+</button>
+
+<div
+class="messages"
+id="messages"></div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- FOOTER -->
+<!-- ========================= -->
+
+<footer>
+
+<p>
+Terima kasih atas doa dan kehadiran Anda
+</p>
+
+<h2>
+Dede Rahma & Deri Ikhwanudin
+</h2>
+
+<br>
+
+<p>
+Merupakan suatu kehormatan bagi kami apabila Anda dapat hadir dan memberikan doa restu.
+</p>
+
+</footer>
+
+</div>
+
+<script>
+
+/* ========================= */
+/* AUTOPLAY MUSIC */
+/* ========================= */
+
+const music = document.getElementById('bg-music');
+
+function playMusic(){
+
+  music.play();
+
+}
+
+/* AUTO PLAY SETELAH KLIK */
+
+document.body.addEventListener('click', function () {
+
+  music.play();
+
+}, { once: true });
+
+/* ========================= */
+/* COUNTDOWN */
+/* ========================= */
+
+const weddingDate =
+new Date("June 5, 2026 07:00:00").getTime();
+
+const countdown =
+setInterval(function(){
+
+const now =
+new Date().getTime();
+
+const distance =
+weddingDate - now;
+
+const days =
+Math.floor(distance / (1000*60*60*24));
+
+const hours =
+Math.floor(
+(distance % (1000*60*60*24))
+/
+(1000*60*60)
+);
+
+const minutes =
+Math.floor(
+(distance % (1000*60*60))
+/
+(1000*60)
+);
+
+const seconds =
+Math.floor(
+(distance % (1000*60))
+/
+1000
+);
+
+document.getElementById("days")
+.innerHTML = days;
+
+document.getElementById("hours")
+.innerHTML = hours;
+
+document.getElementById("minutes")
+.innerHTML = minutes;
+
+document.getElementById("seconds")
+.innerHTML = seconds;
+
+if(distance < 0){
+
+clearInterval(countdown);
+
+document.querySelector(
+".countdown-container"
+).innerHTML =
+"<h2>Acara Sedang Berlangsung</h2>";
+
+}
+
+},1000);
+
+/* ========================= */
+/* FADE */
+/* ========================= */
+
+const fadeElements =
+document.querySelectorAll('.fade-in');
+
+const observer =
+new IntersectionObserver((entries)=>{
+
+entries.forEach((entry)=>{
+
+if(entry.isIntersecting){
+
+entry.target.classList.add('show');
+
+}
+
+});
+
+});
+
+fadeElements.forEach((el)=>{
+
+observer.observe(el);
+
+});
+
+/* ========================= */
+/* RSVP */
+/* ========================= */
+
+function addMessage(){
+
+const name =
+document.getElementById('name').value;
+
+const message =
+document.getElementById('message').value;
+
+if(name === '' || message === ''){
+
+alert(
+'Isi nama dan ucapan terlebih dahulu'
+);
+
+return;
+
+}
+
+const messageBox =
+document.createElement('div');
+
+messageBox.classList.add('message');
+
+messageBox.innerHTML = `
+<h4>${name}</h4>
+<p>${message}</p>
+`;
+
+document.getElementById('messages')
+.prepend(messageBox);
+
+document.getElementById('name').value='';
+
+document.getElementById('message').value='';
+
+}
+/* ========================= */
+/* FLOWER FALL SCRIPT */
+/* ========================= */
+
+function createPetal(){
+  const petal = document.createElement("div");
+  petal.classList.add("petal");
+
+  const flowers = ["❀","✿","🌸","🌺"];
+  petal.innerHTML = flowers[Math.floor(Math.random()*flowers.length)];
+
+  petal.style.left = Math.random() * 100 + "vw";
+  petal.style.animationDuration = (3 + Math.random() * 5) + "s";
+  petal.style.fontSize = (12 + Math.random() * 20) + "px";
+
+  document.body.appendChild(petal);
+
+  setTimeout(()=>{
+    petal.remove();
+  },8000);
+}
+
+setInterval(createPetal, 250);
+
+</script>
+
+</body>
+</html>
